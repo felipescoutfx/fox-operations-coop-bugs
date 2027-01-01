@@ -1,0 +1,98 @@
+name: Bug report / Relatar bug
+description: Something went wrong while playing. / Algo deu errado durante o jogo.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping! You can write in English or Portuguese.
+        Obrigado por ajudar! Você pode escrever em inglês ou português.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / O que aconteceu?
+      description: What you saw, and what each player was doing. / O que você viu e o que cada jogador estava fazendo.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the game? / Em que parte do jogo?
+      placeholder: "Example: Nuclear Warhead Storage Building, B2, gas room"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Who were you? / Quem era você?
+      options:
+        - Host
+        - Client
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who had the problem? / Com quem aconteceu?
+      options:
+        - Host
+        - Client
+        - Both / Os dois
+        - I don't know / Não sei
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem? / Que tipo de problema?
+      options:
+        - The game closed or froze / O jogo fechou ou travou
+        - Stuck, could not continue / Preso, não dava para continuar
+        - The two games were different / Os dois jogos ficaram diferentes
+        - Could not connect / Não conectou
+        - Image or sound / Imagem ou som
+        - Other / Outro
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Mod version / Versão do mod
+      description: It is in mgscoop_versao.txt, in the game folder. Both players need the same one. / Está no mgscoop_versao.txt, na pasta do jogo. Os dois precisam da mesma.
+      placeholder: "2026.12.30.2337"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Connection / Conexão
+      options:
+        - VPN (Radmin, Hamachi...)
+        - Direct IP / IP direto
+        - Same house / Mesma casa
+    validations:
+      required: true
+  - type: input
+    id: characters
+    attributes:
+      label: Characters / Personagens
+      placeholder: "Host: Solid Snake, Client: Meryl"
+  - type: dropdown
+    id: again
+    attributes:
+      label: Does it happen again? / Acontece de novo?
+      options:
+        - Always / Sempre
+        - Sometimes / Às vezes
+        - Only once / Só uma vez
+  - type: textarea
+    id: log
+    attributes:
+      label: Log, video or pictures / Log, vídeo ou fotos
+      description: |
+        Drag files here. The log is mgscoop_pc.log, in the game folder. Put it in a .zip. If you already started the game again, send mgscoop_pc.prev.log, the session before.
+        The mod already hides IP addresses and your Windows user name in the log. This page is public: check your pictures before sending them.
+
+        Arraste os arquivos para cá. O log é o mgscoop_pc.log, na pasta do jogo. Coloque em um .zip. Se você já abriu o jogo de novo, envie o mgscoop_pc.prev.log, a partida anterior.
+        O mod já esconde no log os endereços IP e o seu usuário do Windows. Esta página é pública: confira as suas fotos antes de enviar.

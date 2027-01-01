@@ -8,21 +8,17 @@ Algo deu errado no jogo? Conte aqui.
 
 **English**
 
-1. Open the game and choose **CO-OP**, then **Report a bug**. It opens the form and a folder with the right file already selected.
-2. The site asks you to sign in. If you have no account, creating one is free.
-3. Write what happened and drag the file into the second box.
+1. Click the link above. The site asks you to sign in. If you have no account, creating one is free.
+2. Write what happened.
+3. Open the folder where the game is installed and drag the file **mgscoop_pc** into the second box.
 4. Click the green button at the bottom. Done!
-
-The game does not open? Click the link above and send the file **mgscoop_pc**, from the folder where the game is installed.
 
 **Português**
 
-1. Abra o jogo e escolha **CO-OP**, depois **Report a bug**. Ele abre o formulário e uma pasta com o arquivo certo já selecionado.
-2. O site pede para você entrar. Se não tiver conta, é grátis criar uma.
-3. Escreva o que aconteceu e arraste o arquivo para a segunda caixa.
+1. Clique no link acima. O site pede para você entrar. Se não tiver conta, é grátis criar uma.
+2. Escreva o que aconteceu.
+3. Abra a pasta onde o jogo está instalado e arraste o arquivo **mgscoop_pc** para a segunda caixa.
 4. Clique no botão verde no final. Pronto!
-
-O jogo não abre? Clique no link acima e envie o arquivo **mgscoop_pc**, da pasta onde o jogo está instalado.
 
 ---
 

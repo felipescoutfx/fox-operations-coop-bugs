@@ -1,51 +1,29 @@
-# Fox Operations Coop: bug reports
+# Fox Operations Coop
 
-Bug reports and logs for **Fox Operations Coop**, a fan-made online co-op mod for Metal Gear Solid 1 on PC (GOG version). This page is only for reports: the mod is not here.
+Did something go wrong in the game? Tell us here.
 
-*Português mais abaixo.*
+Algo deu errado no jogo? Conte aqui.
 
-### [➡️ Report a bug](../../issues/new/choose)
+## [➡️ CLICK HERE / CLIQUE AQUI](../../issues/new?template=bug_report.yml)
 
-You need a free GitHub account.
+**English**
 
-1. Look at the [open reports](../../issues) first. If yours is already there, add a comment to it.
-2. If not, open a new one and fill in the form.
-3. Attach the log: `mgscoop_pc.log`, in the game folder. Put it in a `.zip`.
-4. Ask your partner to comment on the same report with their log. Each player has a different one, and both help.
+1. Click the link above. The site asks you to sign in. If you have no account, creating one is free.
+2. Write what happened.
+3. Open the folder where the game is installed and drag the file **mgscoop_pc** into the second box.
+4. Click the green button at the bottom. Done!
 
-**Send the log before opening the game again.** The game keeps only the current session and the one before it (`mgscoop_pc.prev.log`).
+**Português**
 
-### Privacy
-
-- Everything you send here is **public**: the text, the log, pictures and your GitHub name.
-- The mod hides IP addresses and your Windows user name in the log.
-- Check your pictures and videos first: the host screen shows an IP address.
-- Never send passwords or personal data.
+1. Clique no link acima. O site pede para você entrar. Se não tiver conta, é grátis criar uma.
+2. Escreva o que aconteceu.
+3. Abra a pasta onde o jogo está instalado e arraste o arquivo **mgscoop_pc** para a segunda caixa.
+4. Clique no botão verde no final. Pronto!
 
 ---
 
-# Português
+**Good to know:** anyone can see what you send here, so do not write personal data. The file does not show your IP address or your Windows user name. If the site says the file is too big, right-click it, choose to compress it to a ZIP file, and send that one.
 
-Relatos de bug e logs do **Fox Operations Coop**, um mod de co-op online, feito por fã, para o Metal Gear Solid 1 de PC (versão GOG). Esta página é só para os relatos: o mod não está aqui.
+**Bom saber:** qualquer pessoa pode ver o que você envia aqui, então não escreva dados pessoais. O arquivo não mostra o seu IP nem o seu usuário do Windows. Se o site disser que o arquivo é grande demais, clique nele com o botão direito, escolha compactar em arquivo ZIP e envie esse.
 
-### [➡️ Relatar um bug](../../issues/new/choose)
-
-É preciso ter uma conta gratuita no GitHub.
-
-1. Veja antes os [relatos abertos](../../issues). Se o seu já estiver lá, comente nele.
-2. Se não estiver, abra um novo e preencha o formulário.
-3. Anexe o log: `mgscoop_pc.log`, na pasta do jogo. Coloque em um `.zip`.
-4. Peça ao seu parceiro para comentar no mesmo relato com o log dele. Cada jogador tem um diferente, e os dois ajudam.
-
-**Envie o log antes de abrir o jogo de novo.** O jogo guarda só a partida atual e a anterior (`mgscoop_pc.prev.log`).
-
-### Privacidade
-
-- Tudo o que você envia aqui é **público**: o texto, o log, as fotos e o seu nome no GitHub.
-- O mod esconde no log os endereços IP e o seu usuário do Windows.
-- Confira antes as suas fotos e vídeos: a tela do host mostra um endereço IP.
-- Nunca envie senhas nem dados pessoais.
-
----
-
-Metal Gear Solid belongs to Konami. This is an unofficial fan project. / Metal Gear Solid pertence à Konami. Este é um projeto de fã, não oficial.
+*Fan project, not affiliated with Konami. / Projeto de fã, sem ligação com a Konami.*

@@ -16,7 +16,10 @@ body:
     attributes:
       label: The game's file / O arquivo do jogo
       description: |
-        Open the folder where the game is installed, find the file **mgscoop_pc** and drag it into this box. It tells us what went wrong.
-        Abra a pasta onde o jogo está instalado, ache o arquivo **mgscoop_pc** e arraste para esta caixa. Ele mostra o que deu errado.
+        Did you come from the game menu? Drag the file that is already selected in the folder into this box.
+        If not, open the folder where the game is installed and drag the file **mgscoop_pc**.
+
+        Veio pelo menu do jogo? Arraste para esta caixa o arquivo que já está selecionado na pasta.
+        Se não, abra a pasta onde o jogo está instalado e arraste o arquivo **mgscoop_pc**.
 
         Could not find it? Send the report anyway. / Não achou? Envie assim mesmo.
